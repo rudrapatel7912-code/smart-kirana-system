@@ -1,0 +1,212 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    background:#b8955e;
+    min-height:100vh;
+    padding:20px;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    padding:20px 0;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    width:100%;
+    max-width:700px;
+    background:#ffffff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   HEADING
+========================= */
+
+.card h1{
+    text-align:center;
+    color:#222;
+    margin-bottom:10px;
+    font-size:32px;
+}
+
+.card p{
+    text-align:center;
+    color:#666;
+    margin-bottom:30px;
+    font-size:16px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#333;
+}
+
+.form-group input,
+.form-group textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+    border-color:#007bff;
+}
+
+textarea{
+    resize:vertical;
+    min-height:120px;
+}
+
+/* =========================
+   BUTTON GROUP
+========================= */
+
+.btn-group{
+    display:flex;
+    gap:12px;
+    margin-top:10px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn,
+.edit-btn{
+    flex:1;
+    text-decoration:none;
+    text-align:center;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn{
+    background:#007bff;
+    color:#fff;
+}
+
+.btn:hover{
+    background:#0069d9;
+}
+
+.edit-btn{
+    background:#28a745;
+    color:#fff;
+}
+
+.edit-btn:hover{
+    background:#218838;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .card{
+        max-width:100%;
+        padding:30px 25px;
+    }
+
+    .card h1{
+        font-size:28px;
+    }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:480px){
+
+    body{
+        padding:10px;
+    }
+
+    .container{
+        padding:10px 0;
+    }
+
+    .card{
+        width:100%;
+        max-width:100%;
+        padding:25px 20px;
+        border-radius:15px;
+    }
+
+    .card h1{
+        font-size:24px;
+    }
+
+    .card p{
+        font-size:14px;
+        margin-bottom:20px;
+    }
+
+    .form-group input,
+    .form-group textarea{
+        padding:14px;
+        font-size:15px;
+    }
+
+    .btn-group{
+        flex-direction:column;
+    }
+
+    .btn,
+    .edit-btn{
+        width:100%;
+        padding:14px;
+        font-size:15px;
+    }
+}

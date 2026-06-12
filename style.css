@@ -1,0 +1,143 @@
+
+        :root {
+            --bg-brown: #ac8d5b;      /* Your signature light brown */
+            --bg-cream: #FAF6F0;      /* Clean off-white background */
+            --white: #ffffff;
+            --text-dark: #2c1e11;     /* Deep brown-black for premium text readability */
+            --text-muted: #6e5d4f;
+            --button-blue: #007BFF;
+            --button-hover: #0056b3;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-brown);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 15px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 500px; /* Perfect sizing for mobile screens & neat desktop cards */
+            margin: auto;
+        }
+
+        /* --- White Main Card Wrapper --- */
+        .main-card {
+            background-color: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            margin-bottom: 20px;
+        }
+
+        .header {
+            background-color: #333333;
+            color: var(--white);
+            padding: 25px 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .content-body {
+            padding: 30px 20px;
+            text-align: center;
+            background-color: var(--bg-cream);
+        }
+
+        .grocery-image {
+            width: 100%;
+            height: auto;
+            max-height: 220px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        p {
+            font-size: 15px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            font-weight: 400;
+        }
+
+        .sub-text {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        /* --- Flexible Action Buttons --- */
+        .action-group {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 5px;
+        }
+
+        .button {
+            display: block;
+            width: 100%;
+            padding: 14px 20px;
+            background-color: var(--button-blue);
+            color: var(--white);
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: 500;
+            font-size: 16px;
+            transition: all 0.2s ease-in-out;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 123, 255, 0.15);
+        }
+
+        .button:hover {
+            background-color: var(--button-hover);
+            transform: translateY(-1px);
+            box-shadow: 0 6px 12px rgba(0, 123, 255, 0.25);
+        }
+
+        /* Outline variant for secondary action (Register) */
+        .button.btn-secondary {
+            background-color: transparent;
+            color: var(--button-blue);
+            border: 2px solid var(--button-blue);
+            box-shadow: none;
+        }
+
+        .button.btn-secondary:hover {
+            background-color: var(--button-blue);
+            color: var(--white);
+        }
+
+        /* --- Footer Styles --- */
+        .footer {
+            color: rgba(255, 255, 255, 0.9);
+            padding: 15px 0;
+            text-align: center;
+            font-size: 13px;
+            letter-spacing: 0.5px;
+        }
+
+        /* Responsive scaling for larger tablet / desktop viewports */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 550px;
+            }
+            .content-body {
+                padding: 40px 35px;
+            }
+        }
+    

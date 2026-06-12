@@ -1,0 +1,104 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#ac8d5b;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.card{
+    width:420px;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card h1{
+    color:#222;
+    margin-bottom:20px;
+    font-size:32px;
+}
+
+.price{
+    font-size:42px;
+    font-weight:bold;
+    color:#007bff;
+    margin-bottom:25px;
+}
+
+ul{
+    list-style:none;
+    text-align:left;
+    margin-bottom:30px;
+}
+
+ul li{
+    padding:12px 0;
+    border-bottom:1px solid #eee;
+    font-size:16px;
+    color:#444;
+}
+
+.btn{
+    width:100%;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    background:#007bff;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0069d9;
+}
+
+/* Mobile Responsive */
+
+@media screen and (max-width:480px){
+
+    body{
+        padding:15px;
+        background:#ac8d5b;
+    }
+
+    .card{
+        width:100%;
+        padding:25px 20px;
+        border-radius:16px;
+    }
+
+    .card h1{
+        font-size:26px;
+        margin-bottom:15px;
+    }
+
+    .price{
+        font-size:34px;
+        margin-bottom:20px;
+    }
+
+    ul li{
+        font-size:14px;
+        padding:10px 0;
+    }
+
+    .btn{
+        height:50px;
+        font-size:16px;
+        border-radius:10px;
+    }
+}

@@ -1,0 +1,159 @@
+/* =========================================================================
+   1. Core Reset & Global Styles
+   ========================================================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ac8d5b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+
+/* =========================================================================
+   2. Main Layout Container & Card
+   ========================================================================= */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 35px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+}
+
+
+/* =========================================================================
+   3. Typography & Headings
+   ========================================================================= */
+.brand-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #888888;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+/* =========================================================================
+   4. Form Input Fields
+   ========================================================================= */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #111111;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 14px;
+    color: #333333;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Gray styling for custom placeholder text rules */
+.form-group input::placeholder {
+    color: #a0a0a0;
+    font-weight: 300;
+}
+
+/* Subtle focus border interaction */
+.form-group input:focus {
+    border-color: #0070f3;
+    box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.1);
+}
+
+
+/* =========================================================================
+   5. Form Interactivity & Actions
+   ========================================================================= */
+.btn-register {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: #0066ff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-register:hover {
+    background-color: #0052cc;
+}
+
+.btn-register:active {
+    background-color: #0040a3;
+}
+
+
+/* =========================================================================
+   6. Errors & Alerts
+   ========================================================================= */
+.error-box {
+    background-color: #ffeef0;
+    color: #d72323;
+    border: 1px solid #ffd0d6;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/* =========================================================================
+   7. Footer Navigation Link
+   ========================================================================= */
+.footer-text {
+    font-size: 13px;
+    color: #444444;
+    text-align: center;
+}
+
+.footer-text a {
+    color: #2ecc71;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}
