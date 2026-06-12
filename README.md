@@ -30,7 +30,9 @@ A grocery store management system built using PHP, MySQL, HTML, CSS, and JavaScr
 4. Start Apache and MySQL.
 5. Open:
 
-http://localhost/smart_kirana/
+## Live Demo
+
+🔗 https://smart-kirana.lovestoblog.com
 
 ## Author
 
