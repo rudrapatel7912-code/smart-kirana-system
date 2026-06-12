@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Kirana System
 
 A grocery store management system built using PHP, MySQL, HTML, CSS, and JavaScript.
@@ -34,3 +35,7 @@ http://localhost/smart_kirana/
 ## Author
 
 Rudra Patel
+=======
+# smart-kirana-system
+A complete grocery store management system with barcode scanning, cart management, bill generation, QR payments, and WhatsApp bill sharing.
+>>>>>>> 006bce3448c3c6a445d9567771e48620aad05ff0
